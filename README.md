@@ -74,7 +74,7 @@ This project showcases practical SQL skills relevant to data analysis, including
 **Tech Sophia**  
 *Aspiring Data Analyst | SQL*
 
-- GitHub: [Add your GitHub profile](https://github.com/)
+- GitHub: [https://github.com/SophiaOguji]
 - LinkedIn: [https://www.linkedin.com/in/oguji-sophia-b79ab71a6/]
 
 ---
