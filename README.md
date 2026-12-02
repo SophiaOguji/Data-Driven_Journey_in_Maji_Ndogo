@@ -75,7 +75,7 @@ This project showcases practical SQL skills relevant to data analysis, including
 *Aspiring Data Analyst | SQL*
 
 - GitHub: [Add your GitHub profile](https://github.com/)
-- LinkedIn: [Add your LinkedIn profile](https://www.linkedin.com/in/oguji-sophia-b79ab71a6/)
+- LinkedIn: [https://www.linkedin.com/in/oguji-sophia-b79ab71a6/]
 
 ---
 
